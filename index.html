@@ -46,7 +46,7 @@
     <div><label for="b1">목표일</label><input id="b1" type="date" value="2027-01-01"></div>
   </div>
   <label><input id="inc1" type="checkbox" style="width:auto"> 시작일을 1일째로 세기(사귄 날·입대일처럼)</label>
-  <table id="o1"></table>
+  <table id="o1"><tbody><tr class="big"><td>차이</td><td>26일</td></tr><tr><td>D-day</td><td>D-26</td></tr><tr><td>주 단위</td><td>3주 5일</td></tr></tbody></table>
 </section>
 
 <section class="card" aria-label="며칠 뒤 날짜">
@@ -56,7 +56,7 @@
     <div><label for="n2">일수(음수면 며칠 전)</label><input id="n2" type="number" value="100"></div>
   </div>
   <label><input id="inc2" type="checkbox" checked style="width:auto"> 기준일을 1일째로 세기(100일·1000일 기념일)</label>
-  <table id="o2"></table>
+  <table id="o2"><tbody><tr class="big"><td>100일째</td><td>2027년 3월 15일(월)</td></tr><tr><td>1000일</td><td>2029년 8월 31일(금)</td></tr><tr><td>1년(365일)</td><td>2027년 12월 5일(일)</td></tr></tbody></table>
 </section>
 
 <section class="card" aria-label="영업일 계산">
@@ -66,8 +66,8 @@
     <div><label for="b3">종료일</label><input id="b3" type="date" value="2027-02-28"></div>
   </div>
   <label for="n3">시작일 다음 날부터 N영업일 뒤</label><input id="n3" type="number" value="7" min="1">
-  <table id="o3"></table>
-  <p class="sub" id="h3"></p>
+  <table id="o3"><tbody><tr class="big"><td>기간 영업일</td><td>56일</td></tr><tr><td>전체 일수</td><td>85일</td></tr><tr><td>주말·공휴일</td><td>29일</td></tr><tr class="big"><td>7영업일 뒤</td><td>2026년 12월 15일(화)</td></tr></tbody></table>
+  <p class="sub" id="h3">기간 내 공휴일: 2026-12-25 기독탄신일, 2027-01-01 신정, 2027-02-06 설날 연휴, 2027-02-07 설날, 2027-02-08 설날 연휴, 2027-02-09 대체공휴일(설날)</p>
 </section>
 
 <article>
